@@ -1,0 +1,30 @@
+[
+  {
+    "id": "u1",
+    "email": "demo@local",
+    "name": "Demo User",
+    "passwordHash": ""
+  },
+  {
+    "id": "u1763976443258",
+    "email": "test@local",
+    "name": "Tester",
+    "passwordHash": "$2b$10$SzunbfYyaz.yZfubq0zC2.SAdP1ACST2QTNfnDMrKNGzuJb8YhQ/a"
+  },
+  {
+    "id": "u1763976629359",
+    "email": "khanhmer123@gmail.com",
+    "name": "Nguyễn Khánh",
+    "passwordHash": "$2b$10$pEC5VXIGmMi7u/9rJ5qxuO9DDdgSjvZsuXK5NQ6DXUfRARtuJn1WW",
+    "phone": "0962007411",
+    "shippingAddress": {
+      "fullName": "Nguyễn Khánh",
+      "phone": "0962007411",
+      "email": "khanhmer123@gmail.com",
+      "address": "KDC Kim Sơn",
+      "ward": "Tân Phong",
+      "district": "Quận 7",
+      "province": "Hồ Chí Minh"
+    }
+  }
+]

@@ -1,0 +1,18 @@
+[
+  {
+    "id": "u1",
+    "email": "demo@local",
+    "name": "Demo User",
+    "passwordHash": "",
+    "phone": "0987654321",
+    "shippingAddress": {
+      "fullName": "Demo User",
+      "phone": "0987654321",
+      "email": "demo@local",
+      "address": "123 Đường ABC",
+      "ward": "Phường 1",
+      "district": "Quận 1",
+      "province": "TP. Hồ Chí Minh"
+    }
+  }
+]

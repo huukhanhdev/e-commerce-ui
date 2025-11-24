@@ -1,0 +1,32 @@
+[
+  {
+    "id": "b1",
+    "title": "Dinh dưỡng cân bằng cho trẻ 0-3 tuổi",
+    "excerpt": "Những nguyên tắc cơ bản giúp bé phát triển khỏe mạnh trong giai đoạn đầu đời.",
+    "author": "BS. Hoàng Thùy",
+    "date": "2025-11-20",
+    "readTime": "5 phút đọc",
+    "image": "https://images.unsplash.com/photo-1544005313-94ddf0286df2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1080",
+    "content": "<p>Giai đoạn 0-3 tuổi là thời kỳ vàng để phát triển cả về cân nặng, chiều cao và não bộ. Bố mẹ cần chú ý cung cấp đủ năng lượng, protein, chất béo lành mạnh cùng các vitamin và khoáng chất như sắt, kẽm và vitamin D.</p><p>Cho bé ăn đa dạng thực phẩm, theo dõi dấu hiệu dị ứng, và tránh đường tinh luyện, đồ uống có cồn. Tham khảo ý kiến bác sĩ nhi khoa khi cần thiết để điều chỉnh chế độ ăn phù hợp với từng bé.</p>"
+  },
+  {
+    "id": "b2",
+    "title": "Lựa chọn sữa phù hợp cho từng độ tuổi",
+    "excerpt": "Cách đọc nhãn và chọn sản phẩm phù hợp cho con bạn.",
+    "author": "TS. Nguyễn Văn An",
+    "date": "2025-11-18",
+    "readTime": "4 phút đọc",
+    "image": "https://images.unsplash.com/photo-1580910051071-2f2d5c7d7f13?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1080",
+    "content": "<p>Khi chọn sữa cho trẻ, hãy lưu ý thành phần dinh dưỡng: hàm lượng protein, chất béo, các vitamin nhóm B, vitamin D, canxi và sắt. Độ tuổi khác nhau có nhu cầu khác nhau — sữa dành cho trẻ sơ sinh khác với sữa cho trẻ mẫu giáo.</p><p>Ưu tiên sản phẩm có nguồn gốc rõ ràng, tuân thủ tiêu chuẩn an toàn và có hướng dẫn sử dụng cụ thể. Nếu con bạn có vấn đề tiêu hóa hoặc dị ứng, tham khảo ý kiến chuyên gia dinh dưỡng.</p>"
+  },
+  {
+    "id": "b3",
+    "title": "Thói quen ăn uống giúp tăng sức đề kháng",
+    "excerpt": "Một vài thay đổi nhỏ trong bữa ăn giúp cả gia đình khỏe mạnh hơn.",
+    "author": "ThS. Lê Thị Hương",
+    "date": "2025-11-16",
+    "readTime": "3 phút đọc",
+    "image": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1080",
+    "content": "<p>Để tăng sức đề kháng, hãy bổ sung rau củ quả giàu vitamin C, thực phẩm lên men chứa probiotic, và protein từ nguồn sạch. Hạn chế đồ ăn chế biến sẵn và đường.</p><p>Ngủ đủ giấc, vận động nhẹ nhàng hàng ngày và giữ vệ sinh là những yếu tố quan trọng kết hợp với dinh dưỡng để bảo vệ sức khỏe.</p>"
+  }
+]
